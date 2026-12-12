@@ -1,0 +1,6 @@
+{
+  "name": "EUDR Trace AI",
+  "description": "Platform AI pemetaan Drone-to-Polygon, verifikasi legalitas OCR, dan kepatuhan EU Deforestation Regulation (EUDR) untuk rantai pasok komoditas Indonesia menuju pasar Uni Eropa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
